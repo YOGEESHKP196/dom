@@ -1,0 +1,24 @@
+button{
+ background-color:brown; 
+ margin: 5px;  
+ color: aliceblue;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+}
+h1{
+    color: cadetblue;
+    text-align: center;
+}
+*{
+    margin: 0;
+    padding: 0px;
+    
+}
+div{
+    border: 2px solid black;
+    box-align: center;
+}
+p{
+    text-align: center;
+}
